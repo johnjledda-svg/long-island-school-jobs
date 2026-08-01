@@ -30,6 +30,7 @@ async function main() {
   const registry = sources();
   const ids = JSON.parse(fs.readFileSync(queuePath, 'utf8'));
   const live = [];
+  const unmatched = new Map();
   let cursor = 0;
   async function worker() {
     while (cursor < ids.length) {
@@ -38,8 +39,13 @@ async function main() {
     try {
       const response = await fetch(url, { headers: { 'user-agent': 'LongIslandSchoolJobs/0.1 (public vacancy index)' }, signal: AbortSignal.timeout(30000) });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const job = parseOlasDetail(await response.text(), url, registry);
+      const html = await response.text();
+      const job = parseOlasDetail(html, url, registry);
       if (job && (!job.expiresAt || job.expiresAt >= new Date().toISOString().slice(0, 10))) live.push(job);
+      else {
+        const employer = field(html, 'District Name');
+        if (employer) unmatched.set(employer, (unmatched.get(employer) || 0) + 1);
+      }
     } catch (error) { console.error(`${id}: ${error.message}`); }
     }
   }
@@ -50,6 +56,7 @@ async function main() {
   const now = new Date().toISOString();
   writeJson(paths.sources, registry.map(source => activeIds.has(source.id) ? { ...source, platform: 'olas', adapter: 'olas', careersUrl: 'https://olasjobs.org/jobs', enabled: true, status: 'verified', verifiedAt: now } : source));
   console.log(`Published ${live.length} live OLAS jobs from ${activeIds.size} matched districts.`);
+  if (unmatched.size) console.log('Unmatched OLAS employers:', [...unmatched.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])));
 }
 
 if (require.main === module) main().catch(error => { console.error(error); process.exitCode = 1; });

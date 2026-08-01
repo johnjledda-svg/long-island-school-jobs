@@ -137,7 +137,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000049337",
@@ -194,6 +194,19 @@
     "enabled": false,
     "status": "pending_verification",
     "verifiedAt": null
+  },
+  {
+    "id": "private-gersh-autism-academy",
+    "name": "Gersh Autism Academy",
+    "county": "Nassau",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000049886",
@@ -784,6 +797,32 @@
     "verifiedAt": null
   },
   {
+    "id": "private-ahrc-suffolk-childrens-services",
+    "name": "AHRC Suffolk- Children’s Services",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
+    "id": "private-alternatives-for-children",
+    "name": "Alternatives for Children",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
     "id": "nysed-800000037441",
     "bedsId": "800000037441",
     "name": "Amagansett UFSD",
@@ -809,7 +848,20 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
+    "id": "private-ascent-school",
+    "name": "Ascent School",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037849",
@@ -823,7 +875,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037240",
@@ -837,7 +889,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037145",
@@ -851,7 +903,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037066",
@@ -865,7 +917,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036802",
@@ -882,6 +934,19 @@
     "verifiedAt": null
   },
   {
+    "id": "private-brightway-living-learning",
+    "name": "Brightway Living & Learning",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
     "id": "nysed-800000037708",
     "bedsId": "800000037708",
     "name": "Brookhaven-Comsewogue UFSD",
@@ -896,6 +961,19 @@
     "verifiedAt": null
   },
   {
+    "id": "private-building-blocks-developmental-preschool",
+    "name": "Building Blocks Dev. Preschool",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
     "id": "nysed-800000037468",
     "bedsId": "800000037468",
     "name": "Center Moriches UFSD",
@@ -907,7 +985,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037005",
@@ -921,7 +999,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037394",
@@ -949,7 +1027,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037121",
@@ -963,7 +1041,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037792",
@@ -977,7 +1055,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037768",
@@ -991,7 +1069,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037445",
@@ -1019,7 +1097,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037461",
@@ -1075,7 +1153,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036971",
@@ -1089,7 +1167,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036790",
@@ -1145,7 +1223,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037304",
@@ -1159,7 +1237,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037153",
@@ -1173,7 +1251,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037378",
@@ -1187,7 +1265,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037206",
@@ -1204,6 +1282,19 @@
     "verifiedAt": null
   },
   {
+    "id": "private-just-kids-early-childhood",
+    "name": "Just Kids Early Childhood",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
     "id": "nysed-800000036858",
     "bedsId": "800000036858",
     "name": "Kings Park CSD",
@@ -1215,7 +1306,20 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
+    "id": "private-kramer-learning-center",
+    "name": "Kramer Learning Center",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037812",
@@ -1229,7 +1333,20 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
+    "id": "private-little-angels-center",
+    "name": "Little Angels Center, Inc",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036916",
@@ -1243,7 +1360,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037570",
@@ -1257,7 +1374,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036747",
@@ -1271,7 +1388,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037601",
@@ -1299,7 +1416,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037401",
@@ -1330,6 +1447,19 @@
     "verifiedAt": null
   },
   {
+    "id": "private-new-interdisciplinary-school",
+    "name": "New Interdisciplinary School",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
     "id": "nysed-800000036756",
     "bedsId": "800000036756",
     "name": "New Suffolk Common School District",
@@ -1342,6 +1472,19 @@
     "enabled": false,
     "status": "pending_verification",
     "verifiedAt": null
+  },
+  {
+    "id": "private-new-york-therapy-placement-services",
+    "name": "New York Therapy Placement Services",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037838",
@@ -1369,7 +1512,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036782",
@@ -1397,7 +1540,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037638",
@@ -1411,7 +1554,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036815",
@@ -1425,7 +1568,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036828",
@@ -1442,6 +1585,19 @@
     "verifiedAt": null
   },
   {
+    "id": "private-riverhead-charter-school",
+    "name": "Riverhead Charter Schools",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "directoryUrl": "https://olasjobs.org/jobs",
+    "careersUrl": "https://olasjobs.org/jobs",
+    "platform": "olas",
+    "adapter": "olas",
+    "enabled": true,
+    "status": "verified",
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
+  },
+  {
     "id": "nysed-800000036960",
     "bedsId": "800000036960",
     "name": "Riverhead CSD",
@@ -1453,7 +1609,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037612",
@@ -1467,7 +1623,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037678",
@@ -1481,7 +1637,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037420",
@@ -1523,7 +1679,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036928",
@@ -1551,7 +1707,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036899",
@@ -1565,7 +1721,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037464",
@@ -1579,7 +1735,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037260",
@@ -1593,7 +1749,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036824",
@@ -1607,7 +1763,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036793",
@@ -1649,7 +1805,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036788",
@@ -1691,7 +1847,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037081",
@@ -1705,7 +1861,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000036831",
@@ -1719,7 +1875,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037483",
@@ -1733,7 +1889,7 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   },
   {
     "id": "nysed-800000037741",
@@ -1747,6 +1903,6 @@
     "adapter": "olas",
     "enabled": true,
     "status": "verified",
-    "verifiedAt": "2026-08-01T02:59:50.023Z"
+    "verifiedAt": "2026-08-01T03:57:58.909Z"
   }
 ]

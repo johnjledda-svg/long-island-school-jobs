@@ -16,6 +16,13 @@ To crawl enabled sources:
 npm run crawl
 ```
 
+To register verified Long Island nonpublic OLAS employers and refresh both
+public and private OLAS listings:
+
+```bash
+npm run crawl:olas
+```
+
 Refresh the authoritative public-district registry from NYSED:
 
 ```powershell

@@ -5,9 +5,10 @@
   "description": "Searchable index of Long Island public and private school employment opportunities",
   "scripts": {
     "start": "node src/server.js",
-    "start:production": "node scripts/crawl-olas.js && node src/server.js",
+    "start:production": "node scripts/sync-private-olas.js && node scripts/crawl-olas.js && node src/server.js",
     "crawl": "node src/crawl.js",
-    "crawl:olas": "node scripts/crawl-olas.js",
+    "crawl:olas": "node scripts/sync-private-olas.js && node scripts/crawl-olas.js",
+    "sync:private": "node scripts/sync-private-olas.js",
     "sync:sources": "node scripts/sync-nysed.js",
     "test": "node --test"
   },
