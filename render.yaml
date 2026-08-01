@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: long-island-school-jobs
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run start:production
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 24

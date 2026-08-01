@@ -1,0 +1,5 @@
+data/jobs.json
+data/runs.json
+*.log
+.env
+

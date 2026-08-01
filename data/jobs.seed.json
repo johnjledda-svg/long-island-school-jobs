@@ -1,0 +1,53 @@
+[
+  {
+    "id": "demo-1",
+    "title": "Elementary Classroom Teacher",
+    "organization": "Harbor Union Free School District (Demo)",
+    "sourceId": "demo-nassau-public",
+    "county": "Nassau",
+    "schoolType": "Public",
+    "category": "Teaching",
+    "location": "Nassau County, NY",
+    "employmentType": "Full-time",
+    "salary": "$68,000–$112,000",
+    "postedAt": "2026-07-28",
+    "expiresAt": "2026-08-15",
+    "description": "Demo posting showing how a normalized teaching opportunity appears.",
+    "url": "#",
+    "isDemo": true
+  },
+  {
+    "id": "demo-2",
+    "title": "School Counselor",
+    "organization": "North Shore Academy (Demo)",
+    "sourceId": "demo-suffolk-private",
+    "county": "Suffolk",
+    "schoolType": "Private",
+    "category": "Student Support",
+    "location": "Suffolk County, NY",
+    "employmentType": "Full-time",
+    "salary": "Not listed",
+    "postedAt": "2026-07-30",
+    "expiresAt": null,
+    "description": "Demo posting for counseling and student-support roles.",
+    "url": "#",
+    "isDemo": true
+  },
+  {
+    "id": "demo-3",
+    "title": "Substitute School Nurse",
+    "organization": "Harbor Union Free School District (Demo)",
+    "sourceId": "demo-nassau-public",
+    "county": "Nassau",
+    "schoolType": "Public",
+    "category": "Health Services",
+    "location": "Nassau County, NY",
+    "employmentType": "Per diem",
+    "salary": "$235/day",
+    "postedAt": "2026-07-25",
+    "expiresAt": null,
+    "description": "Demo posting for a per-diem registered nurse.",
+    "url": "#",
+    "isDemo": true
+  }
+]

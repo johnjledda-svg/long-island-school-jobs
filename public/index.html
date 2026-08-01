@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chalkboard — Long Island school jobs</title>
+  <meta name="description" content="Search teaching and school staff jobs across Nassau and Suffolk counties.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><span class="mark">C</span><span>Chalkboard<small>LONG ISLAND SCHOOL JOBS</small></span></a>
+    <nav><a href="#jobs">Find jobs</a><a href="#coverage">Coverage</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">NASSAU + SUFFOLK</div>
+      <h1>Work where<br><em>learning happens.</em></h1>
+      <p>One clear view of opportunities across Long Island’s public districts and independent schools.</p>
+      <form id="searchForm" class="search">
+        <label><span>WHAT</span><input id="q" name="q" placeholder="Teacher, counselor, coach…"></label>
+        <label><span>WHERE</span><select id="county" name="county"><option value="">All Long Island</option><option>Nassau</option><option>Suffolk</option></select></label>
+        <button>Search jobs <span>→</span></button>
+      </form>
+      <div id="demoNotice" class="notice" hidden><strong>Preview data</strong> — These listings are examples. Add verified sources and run the crawler to publish live jobs.</div>
+    </section>
+
+    <section class="jobs" id="jobs">
+      <div class="section-head"><div><div class="eyebrow">FRESH OPPORTUNITIES</div><h2>Open positions</h2></div><div id="resultCount" class="count">Loading…</div></div>
+      <div class="layout">
+        <aside aria-label="Filters">
+          <label>School type<select id="schoolType"><option value="">All schools</option><option>Public</option><option>Private</option></select></label>
+          <label>Role category<select id="category"><option value="">All roles</option><option>Teaching</option><option>Student Support</option><option>Health Services</option><option>Athletics</option><option>Operations</option><option>Administration</option><option>Other</option></select></label>
+          <button class="clear" id="clearFilters" type="button">Clear filters</button>
+        </aside>
+        <div><div id="jobList" class="job-list" aria-live="polite"></div><button id="loadMore" class="clear" type="button" hidden>Load more jobs</button></div>
+      </div>
+    </section>
+
+    <section class="coverage" id="coverage">
+      <div><div class="eyebrow light">SOURCE TRANSPARENCY</div><h2>Coverage you can trust.</h2><p>Every source is tracked. A school is only marked indexed after a successful live crawl.</p></div>
+      <div class="stats"><div><strong id="sourceTotal">—</strong><span>registered sources</span></div><div><strong id="sourceVerified">—</strong><span>sources verified</span></div><div><strong id="sourceIndexed">—</strong><span>live sources indexed</span></div></div>
+    </section>
+  </main>
+  <footer><span>Chalkboard</span><span>Built for Long Island educators and school communities.</span></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>
