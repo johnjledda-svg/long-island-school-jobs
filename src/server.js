@@ -24,7 +24,7 @@ function queryJobs(params) {
 }
 
 function json(res, status, body) {
-  res.writeHead(status, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'content-security-policy': "frame-ancestors 'self' https://sites.google.com https://*.google.com" });
+  res.writeHead(status, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'content-security-policy': "frame-ancestors 'self' https://sites.google.com https://*.googleusercontent.com https://*.gstatic.com" });
   res.end(JSON.stringify(body));
 }
 
@@ -33,7 +33,7 @@ function serveFile(res, pathname) {
   const file = path.resolve(publicDir, relative);
   if (!file.startsWith(path.resolve(publicDir)) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) return false;
   const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml' };
-  res.writeHead(200, { 'content-type': `${types[path.extname(file)] || 'application/octet-stream'}; charset=utf-8`, 'content-security-policy': "frame-ancestors 'self' https://sites.google.com https://*.google.com", 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin' });
+  res.writeHead(200, { 'content-type': `${types[path.extname(file)] || 'application/octet-stream'}; charset=utf-8`, 'content-security-policy': "frame-ancestors 'self' https://sites.google.com https://*.googleusercontent.com https://*.gstatic.com", 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin' });
   fs.createReadStream(file).pipe(res);
   return true;
 }
