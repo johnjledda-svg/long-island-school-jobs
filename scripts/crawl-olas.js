@@ -50,7 +50,26 @@ async function main() {
     }
   }
   await Promise.all(Array.from({ length: 8 }, worker));
-  const retained = jobs().filter(job => !job.isDemo && job.provider !== 'OLAS');
+  const previous = jobs();
+  const retained = previous.filter(job => !job.isDemo && job.provider !== 'OLAS');
+  if (live.length === 0) {
+    if (previous.some(job => !job.isDemo && !job.expiresAt || !job.isDemo && new Date(`${job.expiresAt}T23:59:59`) >= new Date())) {
+      console.error('OLAS refresh returned zero jobs; retaining the existing live job store.');
+      process.exitCode = 1;
+      return;
+    }
+    const seed = require('../src/store').readJson(require('../src/store').paths.seed, []);
+    const currentlyValidSeed = seed.filter(job => !job.expiresAt || new Date(`${job.expiresAt}T23:59:59`) >= new Date());
+    if (currentlyValidSeed.length) {
+      writeJson(paths.jobs, currentlyValidSeed);
+      console.error(`OLAS refresh returned zero jobs; restored ${currentlyValidSeed.length} unexpired bundled listings.`);
+      process.exitCode = 1;
+      return;
+    }
+    console.error('OLAS refresh returned zero jobs and no unexpired bundled listings are available.');
+    process.exitCode = 1;
+    return;
+  }
   writeJson(paths.jobs, [...retained, ...live]);
   const activeIds = new Set(live.map(job => job.sourceId));
   const now = new Date().toISOString();

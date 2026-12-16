@@ -33,8 +33,16 @@ const privateSchools = [
 function main() {
   const registry = new Map(sources().map(source => [source.id, source]));
   for (const school of privateSchools) registry.set(school.id, school);
+  const bundled = require('../src/store').readJson(pathForSources(), []);
+  for (const source of bundled) {
+    if (!registry.has(source.id)) registry.set(source.id, source);
+  }
   writeJson(paths.sources, [...registry.values()].sort((a, b) => a.county.localeCompare(b.county) || a.name.localeCompare(b.name)));
   console.log(`Registered ${privateSchools.length} verified nonpublic OLAS sources.`);
+}
+
+function pathForSources() {
+  return require('node:path').join(__dirname, '..', 'data', 'sources.json');
 }
 
 if (require.main === module) main();
